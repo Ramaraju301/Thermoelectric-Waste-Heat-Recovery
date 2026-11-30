@@ -1,6 +1,6 @@
 # Waste Heat Recovery using Thermoelectric Generators
 
-B.Tech Project (BTP), Discipline of Mechanical Engineering, Indian Institute of Technology Indore
+B.Tech Project (BTP), Discipline of Mechanical Engineering, Indian Institute of Technology Indore       
 **Author:** Jaajimoggala Ramaraju (230003028)  |  **Guide:** Prof. Harekrishna Yadav, Associate Professor
 
 ## Overview
